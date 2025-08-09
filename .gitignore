@@ -1,0 +1,90 @@
+# C/C++ build artifacts
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.dll
+*.so
+*.so.*
+*.dylib
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug, profiling, and coverage
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+*.prof
+*.profraw
+*.profdata
+*.gperf
+*.gmon
+gmon.out
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+CTestTestfile.cmake
+CTestCostData.txt
+Testing/
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# Build directories (top-level and nested)
+build/
+build-*/
+**/build/
+**/CMakeFiles/
+**/cmake_install.cmake
+**/CTestTestfile.cmake
+**/Makefile
+
+# Binary/output directories
+bin/
+lib/
+**/bin/
+**/lib/
+
+# Logs and traces
+*.log
+*.trace
+trace.log
+valgrind.log
+
+# Generated profiling assets
+profile/
+*.dot
+*.svg
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python virtual envs for tooling
+.venv/
+venv/
+
+# Backup and temp files
+*~
+*.swp
+*.swo
+*.tmp
+*.temp
+
+# Local tooling
+.gdb_history
